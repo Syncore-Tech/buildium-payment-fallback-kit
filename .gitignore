@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+logs
+*.log
+.DS_Store
+.env
+.env.*
+*.local
+# Real bank files must never be committed
+*.ach
+payment-kit-backup-*.json

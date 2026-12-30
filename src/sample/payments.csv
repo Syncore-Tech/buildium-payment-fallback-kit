@@ -1,0 +1,37 @@
+Payee Name,Payment Type,Routing Number,Account Number,Account Type,Amount,Memo
+Dana Hartwell,Owner Draw,990001106,9900100100,Checking,2450.00,SAMPLE-DRAW-01
+Marcus Ilesanmi,Owner Draw,990002202,9900100137,Checking,1875.50,SAMPLE-DRAW-02
+Juniper Lane Holdings LLC,Owner Draw,990003308,9900100174,Checking,6320.75,SAMPLE-DRAW-03
+Priya Raghunath,Owner Draw,990004404,9900100211,Savings,3110.00,SAMPLE-DRAW-04
+Tobias Fenwick,Owner Draw,990005500,9900100248,Checking,980.25,SAMPLE-DRAW-05
+Elena Marchetti-Cruz,Owner Draw,990001106,9900100285,Checking,4275.00,SAMPLE-DRAW-06
+Oakhollow Rentals LLC,Owner Draw,990002202,9900100322,Checking,8140.40,SAMPLE-DRAW-07
+Samuel Okonjo,Owner Draw,990003308,9900100359,Savings,1540.00,SAMPLE-DRAW-08
+Greta Lindqvist,Owner Draw,990004404,9900100396,Checking,2015.60,SAMPLE-DRAW-09
+Winslow Family Trust,Owner Draw,990005500,9900100433,Checking,5230.00,SAMPLE-DRAW-10
+Hector Villaseñor,Owner Draw,990001106,9900100470,Checking,1760.00,SAMPLE-DRAW-11
+Naomi Brightwater,Owner Draw,990002202,9900100507,Savings,2890.35,SAMPLE-DRAW-12
+Copper Kettle Properties LLC,Owner Draw,990003308,9900100544,Checking,7415.00,SAMPLE-DRAW-13
+Ian Prescott-Vale,Owner Draw,990004404,9900100581,Checking,1325.80,SAMPLE-DRAW-14
+Yuki Tanabe,Owner Draw,990005500,9900100618,Checking,3640.00,SAMPLE-DRAW-15
+Rosalind Achterberg,Owner Draw,990001106,9900100655,Savings,2205.00,SAMPLE-DRAW-16
+Blue Heron Partners LP,Owner Draw,990002202,9900100692,Checking,9120.15,SAMPLE-DRAW-17
+Calvin Mbeki-Stone,Owner Draw,990003308,9900100729,Checking,1695.00,SAMPLE-DRAW-18
+Fiona Drummond,Owner Draw,990004404,9900100766,Checking,2570.90,SAMPLE-DRAW-19
+Leopold Sarkisian,Owner Draw,990005500,9900100803,Savings,1105.00,SAMPLE-DRAW-20
+Amara Nwachukwu,Owner Draw,990001106,9900100840,Checking,3385.45,SAMPLE-DRAW-21
+Stonebridge Duplex LLC,Owner Draw,990002202,9900100877,Checking,4820.00,SAMPLE-DRAW-22
+Theo Vanterpool,Owner Draw,990003308,9900100914,Checking,1450.00,SAMPLE-DRAW-23
+Beatrix Colloway,Owner Draw,990004405,9900100951,Savings,2765.20,SAMPLE-DRAW-24
+Omar Haddadin,Owner Draw,990005500,9900100988,Checking,1990.00,SAMPLE-DRAW-25
+Clearbrook Plumbing Inc,Vendor Bill,990003308,9900200200,Checking,845.50,SAMPLE-INV-2041
+Summit Ridge Roofing LLC,Vendor Bill,990004404,9900200241,Checking,3200.00,SAMPLE-INV-2042
+Cedar Point Landscaping,Vendor Bill,990005500,9900200282,Checking,610.00,SAMPLE-INV-2043
+Brightwire Electric Co,Vendor Bill,990001106,9900200323,Checking,1275.75,SAMPLE-INV-2044
+Tidewater Cleaning Services,Vendor Bill,990002202,9900200364,Checking,420.00,SAMPLE-INV-2045
+Ironwood Locksmiths,Vendor Bill,990003308,9900200405,Checking,185.00,SAMPLE-INV-2046
+Northgate Pest Control,Vendor Bill,990004404,9900200446,Checking,240.00,SAMPLE-INV-2047
+Fairlane HVAC Services,Vendor Bill,990005500,9900200487,Checking,1890.25,SAMPLE-INV-2048
+Pinecrest Painting,Vendor Bill,990001106,9900200528,Checking,975.00,SAMPLE-INV-2049
+Harbor Appliance Repair,Vendor Bill,990002202,9900200569,Checking,0.00,SAMPLE-INV-2050
+Clearbrook Plumbing Inc,Vendor Bill,990003308,9900200200,Checking,845.50,SAMPLE-INV-2041
